@@ -7,9 +7,9 @@ import customtkinter as ctk
 
 class HotelManagementApp:
     ROOM_TYPES = {
-        "Standard": {"price": 1200.0, "icon": "🛏️"},
-        "Deluxe": {"price": 2200.0, "icon": "🏨"},
-        "Suite": {"price": 4000.0, "icon": "👑"},
+        "Standard": {"price": 1200.0},
+        "Deluxe": {"price": 2200.0},
+        "Suite": {"price": 4000.0},
     }
 
     def __init__(self, root: ctk.CTk):
