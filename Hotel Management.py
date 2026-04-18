@@ -361,7 +361,7 @@ class HotelManagementApp:
         button.grid(row=row, column=column, sticky="ew", padx=4, pady=4)
 
     def _display_name(self, room_type):
-        return f"{self.ROOM_TYPES[room_type]['icon']} {room_type}"
+        return room_type
 
     def _on_close(self):
         self.conn.close()
